@@ -1,0 +1,10 @@
+# Basic Intro
+Hello and welcome to my writeups for HackTheBox, I won't be publishing sections for active machines or challenges. I'm still trying to figure out how I want to structure this long-term but for now I think I'll keep it fairly flat. I'm still working out the finer details of each writeup, I just know I won't be storing specific things (such as the binary's used themselves) here.
+
+I do plan on setting up different projects for different sites or specific interest in the near future.
+
+# Sections
+## Retired Machines
+
+## Retired Challenges
+
