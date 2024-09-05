@@ -5,6 +5,6 @@ I do plan on setting up different projects for different sites or specific inter
 
 # Sections
 ## Retired Machines
-
+[Test Machine (Diff, OS Type)](https://github.com/Welshie-Sec/HackTheBox/wiki/Test-Machine)
 ## Retired Challenges
 
