@@ -5,8 +5,11 @@ I do plan on setting up different projects for different sites or specific inter
 
 # Sections
 ## Retired Machines
-[Test Machine (Diff, OS Type)](https://github.com/Welshie-Sec/HackTheBox/wiki/Test-Machine)
+<Coming Soon>
 ## Retired Challenges
 ### Reversing
 [FlagCasino (Very Easy)](https://github.com/Welshie-Sec/HackTheBox/blob/master/Retired%20Challenges/Reversing/FlagCasino/FlagCasino.md)
+### OSINT
+[Money Flowz (Easy?)](https://github.com/Welshie-Sec/HackTheBox/blob/master/Retired%20Challenges/OSINT/Money%20Flowz/Money%20Flowz.md)
 ## Retired Sherlocks
+[Crown Jewel-1 (Very Easy, DFIR)](https://github.com/Welshie-Sec/HackTheBox/blob/master/Retired%20Sherlocks/CrownJewel-1/CrownJewel1.md)
