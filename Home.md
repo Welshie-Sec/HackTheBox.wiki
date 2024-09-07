@@ -5,7 +5,7 @@ I do plan on setting up different projects for different sites or specific inter
 
 # Sections
 ## Retired Machines
-<Coming Soon>
+  <Coming Soon!>
 ## Retired Challenges
 ### Reversing
 [FlagCasino (Very Easy)](https://github.com/Welshie-Sec/HackTheBox/blob/master/Retired%20Challenges/Reversing/FlagCasino/FlagCasino.md)
