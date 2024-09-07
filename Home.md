@@ -9,6 +9,8 @@ I do plan on setting up different projects for different sites or specific inter
 ## Retired Challenges
 ### Reversing
 [FlagCasino (Very Easy)](https://github.com/Welshie-Sec/HackTheBox/blob/master/Retired%20Challenges/Reversing/FlagCasino/FlagCasino.md)
+
+[Shattered Tablet (Very Easy)](https://github.com/Welshie-Sec/HackTheBox/blob/master/Retired%20Challenges/Reversing/Shattered%20Tablet/Shattered%20Tablet.md)
 ### OSINT
 [Money Flowz (Easy?)](https://github.com/Welshie-Sec/HackTheBox/blob/master/Retired%20Challenges/OSINT/Money%20Flowz/Money%20Flowz.md)
 ## Retired Sherlocks
