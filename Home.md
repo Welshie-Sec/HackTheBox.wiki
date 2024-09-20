@@ -7,6 +7,8 @@ I do plan on setting up different projects for different sites or specific inter
 ## Retired Machines
   <Coming Soon!>
 ## Retired Challenges
+### Web
+[Flag Command (Very Easy)](https://github.com/Welshie-Sec/HackTheBox/blob/master/Retired%20Challenges/WEB/FlagCommand/Flag%20Command.md)
 ### Reversing
 [FlagCasino (Very Easy)](https://github.com/Welshie-Sec/HackTheBox/blob/master/Retired%20Challenges/Reversing/FlagCasino/FlagCasino.md)
 
